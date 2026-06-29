@@ -1,7 +1,5 @@
-# taster's_choice — 2D RCS Simulator (Original)
-
-Internal reference. Superseded by **nestcafe**.
-
+# 2D RCS Simulator 
+## tester's_choice
 ---
 
 ## What it does
@@ -64,10 +62,7 @@ imageio
 
 
 
-# nestcafe — 2D RCS Simulator (Revised)
-
-Internal reference. Revised version of **taster's_choice**.
-
+## nestcafe 
 ---
 
 ## What it does
