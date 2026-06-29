@@ -111,7 +111,7 @@ def circular_smooth(arr, half_w):
 # =======================================================================
 #                           PHYSICS ENGINE
 # =======================================================================
-def compute_shape_rcs_fields(shape_str, p1, p2, p3,Ns=1000):
+def compute_shape_rcs_fields(shape_str, p1, p2, p3,k = 10,theta_inc = 90,Ns=1000):
     """
     Core Physics Engine: Calculates MoM, PO, Near-Fields, and Far-Fields.
 
@@ -132,8 +132,6 @@ def compute_shape_rcs_fields(shape_str, p1, p2, p3,Ns=1000):
     step only; it does not alter the physics, it reduces numerical noise
     from the discrete boundary-element representation.
     """
-    k = 10
-    theta_inc = 90
     phase_offset = theta_inc          # shape automatically faces incoming wave
     phi_i = np.radians(theta_inc)
     Ns    = Ns
