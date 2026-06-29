@@ -93,13 +93,13 @@ def strip_duplicates(xi, yi):
 # =======================================================================
 #                           PHYSICS ENGINE
 # =======================================================================
-def compute_shape_rcs_fields(shape_str, p1, p2, p3):
+def compute_shape_rcs_fields(shape_str, p1, p2, p3,Ns=1000):
     """Core Physics Engine: Calculates MoM, PO, Near-Fields, and Far-Fields."""
     k = 10
     theta_inc = 90
     phase_offset = theta_inc  # Shape automatically points to incoming wave
     phi_i = np.radians(theta_inc)
-    Ns = 1000
+    Ns = Ns
     glim = 8
     gres = 0.15
 
