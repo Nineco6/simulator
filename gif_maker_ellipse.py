@@ -7,7 +7,7 @@ import os
 from concurrent.futures import ProcessPoolExecutor
 
 # Import the physics engine from your existing file
-from nescafe import compute_shape_rcs_fields
+from Engine.nescafe import compute_shape_rcs_fields
 
 # Ignore plotting warnings for clean execution
 warnings.filterwarnings('ignore')
